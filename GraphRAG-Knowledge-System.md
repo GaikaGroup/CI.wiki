@@ -753,6 +753,9 @@ Planned improvements:
 
 ---
 
+*Last updated: November 22, 2025*  
+*Platform Version: 1.1.0*
+
 **Related Documentation**:
 - [Document Processing](Document-Processing)
 - [API Reference](API-Reference)

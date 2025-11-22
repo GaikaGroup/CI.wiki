@@ -519,6 +519,9 @@ Planned improvements:
 
 ---
 
+*Last updated: November 22, 2025*  
+*Platform Version: 1.1.0*
+
 **Related Documentation**:
 - [Voice Chat Architecture](https://github.com/GaikaGroup/CI/blob/main/VOICE_CHAT_ARCHITECTURE.md)
 - [Cat Avatar Implementation](https://github.com/GaikaGroup/CI/blob/main/docs/cat-avatar-implementation.md)

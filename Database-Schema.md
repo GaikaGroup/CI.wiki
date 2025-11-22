@@ -763,6 +763,9 @@ GROUP BY state;
 
 ---
 
+*Last updated: November 22, 2025*  
+*Platform Version: 1.1.0*
+
 **Related Documentation**:
 - [Installation Guide](Installation-Guide)
 - [API Reference](API-Reference)

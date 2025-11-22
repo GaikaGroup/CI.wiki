@@ -371,4 +371,7 @@ rm -rf CI
 
 ---
 
+*Last updated: November 22, 2025*  
+*Platform Version: 1.1.0*
+
 **Need help?** Check the [Troubleshooting](Troubleshooting) guide or [Common Issues](Common-Issues).

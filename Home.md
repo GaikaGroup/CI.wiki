@@ -132,5 +132,5 @@ Navigate using the sidebar or search for specific topics.
 
 ---
 
-*Last updated: November 2024*  
+*Last updated: November 22, 2025*  
 *Platform Version: 1.1.0*

@@ -957,6 +957,9 @@ POST /api/admin/webhooks
 
 ---
 
+*Last updated: November 22, 2025*  
+*Platform Version: 1.1.0*
+
 **Related Documentation**:
 - [Authentication Guide](Authentication-Guide)
 - [Testing Guide](Testing-Guide)
